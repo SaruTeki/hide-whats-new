@@ -1,0 +1,46 @@
+Hide What's New - Installation
+==============================
+
+This pack contains:
+- com.saruteki.hide-whats-new.star : the Millennium plugin that hides the "What's New" section on the Steam Library home page.
+- INSTALL_HIDE_WHATS_NEW.bat : the automatic installer for Windows.
+- UNINSTALL_HIDE_WHATS_NEW.bat : removes the plugin again.
+- INSTALLATION.txt : this file.
+
+Requirements:
+- Steam on Windows (for the .bat installer).
+- Millennium 3.4 or newer. The installer checks for Millennium 3.4 or newer before it copies the plugin.
+
+Automatic installation (recommended):
+1. Close Steam completely.
+2. Extract all files from the ZIP into one folder.
+3. Double-click INSTALL_HIDE_WHATS_NEW.bat.
+4. If Windows asks for administrator permission, click Yes.
+5. Wait for "Done".
+6. Start Steam.
+7. Open Steam -> Millennium -> Plugins and enable "Hide What's New".
+8. Open Library -> Home. The "What's New" section is hidden.
+
+What the .bat file does:
+- Checks that Millennium 3.4 or newer is installed.
+- Waits until Steam is closed.
+- Copies com.saruteki.hide-whats-new.star to C:\Program Files (x86)\Steam\millennium\plugins\ (or the Steam folder found on the PC).
+- Asks for administrator permission only if Windows blocks the copy.
+
+Manual installation:
+1. Close Steam.
+2. Copy com.saruteki.hide-whats-new.star to:
+   C:\Program Files (x86)\Steam\millennium\plugins\
+   (or your own Steam/millennium/plugins folder)
+3. Start Steam.
+4. Open Steam -> Millennium -> Plugins and enable "Hide What's New".
+
+Upgrading, disabling and uninstalling:
+- If an older Hide What's New .star file is still in the plugins folder, delete it first so only one copy is enabled.
+- To show the "What's New" section again, disable "Hide What's New" in Steam -> Millennium -> Plugins and reload the Steam interface.
+- To remove the plugin, close Steam and run UNINSTALL_HIDE_WHATS_NEW.bat, or delete com.saruteki.hide-whats-new.star from the plugins folder.
+
+Notes:
+- The plugin is not signed. Millennium may show a warning; allow it.
+- If "What's New" is still visible after restarting Steam, open Steam -> Millennium -> Plugins and make sure "Hide What's New" is enabled, then restart Steam.
+- The plugin does not edit theme files and needs no theme.

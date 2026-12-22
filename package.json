@@ -1,0 +1,21 @@
+{
+  "name": "hide-whats-new",
+  "version": "2.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Millennium plugin that hides the What's New section in Steam's Library.",
+  "scripts": {
+    "prebuild": "node -e \"require('node:fs').mkdirSync('dist',{recursive:true})\"",
+    "build": "starlight pack --release",
+    "dev": "starlight watch",
+    "lsp": "starlight lsp",
+    "check": "tsc --noEmit",
+    "prepare": "starlight lsp"
+  },
+  "devDependencies": {
+    "@steambrew/starlight": "^1.1.7",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "typescript": "~6.0.3"
+  }
+}

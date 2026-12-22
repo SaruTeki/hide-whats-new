@@ -1,0 +1,20 @@
+[plugin]
+id = "com.saruteki.hide-whats-new"
+name = "Hide What's New"
+version = "2.1.0"
+author = "SaruTeki"
+description = "Hides the What's New section in Steam's Library. Works with the current Steam layout."
+
+[backend]
+entry = "backend/main.lua"
+sources = ["backend/**/*.lua"]
+
+[frontend]
+entry = "frontend/index.tsx"
+
+[compiler]
+output_path = "dist/com.saruteki.hide-whats-new.star"
+
+[dev]
+auto_restart = true
+reload_steamui_when = "both"
