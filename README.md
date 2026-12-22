@@ -44,7 +44,7 @@ Download [`hide-whats-new.zip`](https://github.com/SaruTeki/hide-whats-new/relea
 
 ### Manual install
 
-1. Download [`dist/com.saruteki.hide-whats-new.star`](https://github.com/SaruTeki/hide-whats-new/releases/download/v2.1.0/com.saruteki.hide-whats-new.star).
+1. Download [`com.saruteki.hide-whats-new.star`](https://github.com/SaruTeki/hide-whats-new/releases/download/v2.1.0/com.saruteki.hide-whats-new.star).
 2. Copy it to `Steam/millennium/plugins/`. On Windows this is usually `C:\Program Files (x86)\Steam\millennium\plugins\`.
 3. Start Steam, open **Steam -> Millennium -> Plugins** and enable **Hide What's New**.
 4. Open **Library -> Home**.
