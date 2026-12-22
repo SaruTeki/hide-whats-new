@@ -1,3 +1,4 @@
 node_modules/
 .millennium/
 .millennium/lsp/
+dist/hide-whats-new.zip

@@ -77,7 +77,7 @@ python pack/build-pack.py
 ```
 
 - `npm run build` writes `dist/com.saruteki.hide-whats-new.star`.
-- `python pack/build-pack.py` writes `dist/hide-whats-new.zip`.
+- `python pack/build-pack.py` writes `dist/hide-whats-new.zip`; in a git checkout it also refreshes `hide-whats-new.zip` at the repository root.
 
 ## Project layout
 
@@ -88,7 +88,7 @@ python pack/build-pack.py
 - `frontend/whats-new.ts`: finds the What's New section and hides it.
 - `pack/`: Windows installer and uninstaller, `INSTALLATION.txt`, and the ZIP build script.
 - `dist/com.saruteki.hide-whats-new.star`: built plugin, ready to copy into `Steam/millennium/plugins/`.
-- `hide-whats-new.zip`: shareable Windows pack (plugin, installer, uninstaller, installation text).
+- `hide-whats-new.zip`: shareable Windows pack (plugin, installer, uninstaller, installation text), refreshed by `pack/build-pack.py`.
 - `docs/`: showcase page for GitHub Pages (not needed to run the plugin).
 
 ## Credits

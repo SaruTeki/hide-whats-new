@@ -39,6 +39,18 @@
     }
   }
 
+  /* After an instant jump (End key, anchor), reveal every block now in view or
+     already above it, so nothing stays transparent off-screen. */
+  function revealAboveFold() {
+    if (!document.documentElement.classList.contains("js")) return;
+    reveals.forEach((el) => {
+      if (!el.classList.contains("in") && el.getBoundingClientRect().top < window.innerHeight) {
+        el.classList.add("in");
+      }
+    });
+  }
+  window.addEventListener("scroll", revealAboveFold, { passive: true });
+
   /* Library Home preview: switch between the shelf and the clean home. */
   const mock = $("#steam-mock");
   const viewButtons = $$(".seg-btn");

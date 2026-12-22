@@ -1,4 +1,5 @@
 import hashlib
+import shutil
 import zipfile
 from pathlib import Path
 
@@ -8,6 +9,7 @@ INSTALL = ROOT / "pack" / "INSTALLATION.txt"
 BAT = ROOT / "pack" / "INSTALL_HIDE_WHATS_NEW.bat"
 UNINSTALL = ROOT / "pack" / "UNINSTALL_HIDE_WHATS_NEW.bat"
 OUT = ROOT / "dist" / "hide-whats-new.zip"
+ROOT_ZIP = ROOT / "hide-whats-new.zip"
 
 for path in (PLUGIN, INSTALL, BAT, UNINSTALL):
     if not path.is_file():
@@ -26,6 +28,11 @@ with zipfile.ZipFile(OUT, "w", compression=zipfile.ZIP_DEFLATED, compresslevel=9
     zf.writestr("INSTALL_HIDE_WHATS_NEW.bat", crlf_bytes(BAT))
     zf.writestr("UNINSTALL_HIDE_WHATS_NEW.bat", crlf_bytes(UNINSTALL))
     zf.writestr("INSTALLATION.txt", crlf_bytes(INSTALL))
+
+# In a git checkout, keep the downloadable ZIP at the repository root in sync.
+if (ROOT / ".git").exists():
+    shutil.copyfile(OUT, ROOT_ZIP)
+    print(f"Updated {ROOT_ZIP} ({ROOT_ZIP.stat().st_size} bytes)")
 
 print(f"Created {OUT} ({OUT.stat().st_size} bytes)")
 print("SHA256", hashlib.sha256(OUT.read_bytes()).hexdigest())
