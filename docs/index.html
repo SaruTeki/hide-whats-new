@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hide What's New — Millennium plugin for Steam</title>
+  <meta name="description" content="Millennium plugin for the Steam desktop client that hides the What's New section on Library Home: the title, the settings gear, the news cards and the empty shelf space. No theme needed, reversible.">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#060d12">
+  <meta property="og:title" content="Hide What's New — Millennium plugin for Steam">
+  <meta property="og:description" content="The What's New shelf, gone from your Steam Library home. A small, reversible Millennium plugin with no settings and no theme needed.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://saruteki.github.io/hide-whats-new/">
+  <meta property="og:image" content="https://saruteki.github.io/hide-whats-new/assets/preview.jpg">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://saruteki.github.io/hide-whats-new/">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+  <a class="skip" href="#content">Skip to content</a>
+
+  <header class="topbar">
+    <div class="wrap topbar-in">
+      <a class="brand" href="#top" aria-label="Hide What's New, back to top">
+        <img src="assets/favicon.svg" alt="" width="36" height="36">
+        <span class="brand-txt">
+          <span class="brand-name">Hide What's New</span>
+          <span class="brand-sub">Millennium plugin · Steam</span>
+        </span>
+      </a>
+      <nav class="nav" aria-label="Page sections">
+        <a href="#overview">Overview</a>
+        <a href="#how">How it works</a>
+        <a href="#installation">Installation</a>
+        <a href="#notes">Notes</a>
+      </nav>
+      <div class="topbar-act">
+        <a class="btn btn-ghost btn-sm" href="https://github.com/SaruTeki/hide-whats-new" target="_blank" rel="noopener">
+          <svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
+          GitHub
+        </a>
+        <a class="btn btn-crimson btn-sm" href="https://github.com/SaruTeki/hide-whats-new/raw/main/hide-whats-new.zip" download>Download</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="content">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span>Millennium plugin for Steam</p>
+          <h1 class="hero-title" id="hero-title"><span class="title-line">Hide</span><span class="title-line">What&rsquo;s New</span></h1>
+          <p class="hero-tag">The What&rsquo;s New shelf, gone from your Library home.</p>
+          <p class="hero-lead">A small Millennium plugin for the Steam desktop client. It hides the whole What&rsquo;s New section on Library Home — the title, the settings gear, the news cards and the empty space they leave behind. Turn it off and everything comes back.</p>
+          <div class="cta-row">
+            <a class="btn btn-crimson btn-lg" href="https://github.com/SaruTeki/hide-whats-new/raw/main/hide-whats-new.zip" download>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4.2-4.2M12 15l4.2-4.2M5 20h14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              Download the plugin
+              <span class="btn-meta">v2.1.0 · ZIP</span>
+            </a>
+            <a class="btn btn-ghost btn-lg" href="https://github.com/SaruTeki/hide-whats-new" target="_blank" rel="noopener">
+              <svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
+              View on GitHub
+            </a>
+          </div>
+          <ul class="chips" aria-label="Key points">
+            <li>Millennium 3.4+</li>
+            <li>Steam desktop</li>
+            <li>No settings</li>
+            <li>Reversible</li>
+          </ul>
+        </div>
+
+        <div class="hero-visual">
+          <div class="mock-wrap">
+            <div class="mock-bar">
+              <span class="mock-title"><span class="mock-live" aria-hidden="true"></span>Library Home preview</span>
+              <div class="seg" role="group" aria-label="Library Home preview state">
+                <button type="button" class="seg-btn" data-view="before" aria-pressed="false">Before</button>
+                <button type="button" class="seg-btn is-active" data-view="after" aria-pressed="true">After</button>
+              </div>
+            </div>
+            <div class="steam-mock" id="steam-mock" data-state="after" aria-hidden="true">
+              <div class="sm-top">
+                <div class="sm-menu"><span>Steam</span><span>View</span><span>Friends</span><span>Games</span><span>Help</span></div>
+                <div class="sm-winctl"><i></i><i></i><i></i></div>
+              </div>
+              <div class="sm-nav">
+                <span class="sm-arrow">‹</span><span class="sm-arrow">›</span>
+                <div class="sm-tabs"><span>Store</span><span class="is-active">Library</span><span>Community</span><span>SaruTeki</span></div>
+                <div class="sm-account"><i class="sm-avatar"></i><span>SaruTeki</span></div>
+              </div>
+              <div class="sm-body">
+                <aside class="sm-side">
+                  <div class="sm-side-top"><span class="sm-home">Home</span><span class="sm-grid">▦</span></div>
+                  <div class="sm-filter">Games &amp; Software <b>▾</b></div>
+                  <div class="sm-search">Search by name</div>
+                  <div class="sm-label">Favorites</div>
+                  <div class="sm-item is-active"><i class="sm-dot sm-dot--crimson"></i>Hollow Knight: Silksong</div>
+                  <div class="sm-item"><i class="sm-dot sm-dot--gold"></i>Dead by Daylight</div>
+                  <div class="sm-item"><i class="sm-dot sm-dot--teal"></i>No Man's Sky</div>
+                  <div class="sm-item"><i class="sm-dot sm-dot--steel"></i>Hades II</div>
+                  <div class="sm-label">All games</div>
+                  <div class="sm-item"><i class="sm-dot sm-dot--violet"></i>Satisfactory</div>
+                  <div class="sm-item"><i class="sm-dot sm-dot--red"></i>Risk of Rain 2</div>
+                </aside>
+                <div class="sm-main">
+                  <div class="sm-pill">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3l18 18"/><path d="M10.6 10.6a2 2 0 0 0 2.8 2.8"/><path d="M9.9 5.2A10.4 10.4 0 0 1 12 5c4.4 0 8.2 2.7 9.8 6.5a10.7 10.7 0 0 1-2.6 3.7"/><path d="M6.2 6.7A10.9 10.9 0 0 0 2.2 11.5 10.4 10.4 0 0 0 12 18c1 0 2-.1 2.9-.4"/></svg>
+                    What's New hidden
+                  </div>
+                  <section class="sm-shelf sm-shelf--whatsnew">
+                    <div class="sm-shelf-inner">
+                      <div class="sm-shelf-head">
+                        <span class="sm-shelf-title">What&rsquo;s New</span>
+                        <span class="sm-tools"><span class="sm-sort">Last month</span><svg class="sm-gear" viewBox="0 0 24 24"><path fill="currentColor" d="M19.14 12.94c.04-.3.06-.61.06-.94s-.02-.64-.07-.94l2.03-1.58a.49.49 0 0 0 .12-.62l-1.92-3.32a.49.49 0 0 0-.6-.22l-2.39.96a7.03 7.03 0 0 0-1.62-.94l-.36-2.54a.48.48 0 0 0-.48-.41h-3.84a.48.48 0 0 0-.48.41l-.36 2.54c-.59.24-1.13.57-1.62.94l-2.39-.96a.49.49 0 0 0-.6.22L2.74 8.86a.49.49 0 0 0 .12.62l2.03 1.58c-.05.3-.07.62-.07.94s.02.64.07.94l-2.03 1.58a.49.49 0 0 0-.12.62l1.92 3.32c.13.22.39.31.6.22l2.39-.96c.5.38 1.03.7 1.62.94l.36 2.54c.05.24.24.41.48.41h3.84c.24 0 .44-.17.48-.41l.36-2.54c.59-.24 1.13-.56 1.62-.94l2.39.96c.22.08.47 0 .6-.22l1.92-3.32a.49.49 0 0 0-.12-.62l-2.03-1.58ZM12 15.6A3.6 3.6 0 1 1 12 8.4a3.6 3.6 0 0 1 0 7.2Z"/></svg></span>
+                      </div>
+                      <div class="sm-cards">
+                        <div class="sm-news sm-news--1"><span class="sm-news-tag">Update</span><b>Patch notes</b></div>
+                        <div class="sm-news sm-news--2"><span class="sm-news-tag">Event</span><b>Silk &amp; Song</b></div>
+                        <div class="sm-news sm-news--3"><span class="sm-news-tag">News</span><b>Community picks</b></div>
+                        <div class="sm-news sm-news--4"><span class="sm-news-tag">Sale</span><b>Midweek deals</b></div>
+                      </div>
+                      <div class="sm-hidden-flag"><span>Hidden by the plugin</span></div>
+                    </div>
+                  </section>
+                  <section class="sm-shelf sm-shelf--recent">
+                    <div class="sm-shelf-head">
+                      <span class="sm-shelf-title">Recent games</span>
+                      <span class="sm-tools"><span class="sm-sort">Sort by recent</span></span>
+                    </div>
+                    <div class="sm-covers">
+                      <div class="sm-cover sm-cover--1"><span class="sm-cover-name">Silksong</span></div>
+                      <div class="sm-cover sm-cover--2"><span class="sm-cover-name">Dead by Daylight</span></div>
+                      <div class="sm-cover sm-cover--3"><span class="sm-cover-name">No Man's Sky</span></div>
+                      <div class="sm-cover sm-cover--4"><span class="sm-cover-name">Satisfactory</span></div>
+                      <div class="sm-cover sm-cover--5"><span class="sm-cover-name">Hades II</span></div>
+                    </div>
+                  </section>
+                  <section class="sm-shelf sm-shelf--friends">
+                    <div class="sm-shelf-head"><span class="sm-shelf-title">Friends who play</span></div>
+                    <div class="sm-friends">
+                      <span class="sm-friend"><i class="sm-avatar sm-avatar--teal"></i>12 online</span>
+                      <span class="sm-friend"><i class="sm-avatar sm-avatar--gold"></i>4 in game</span>
+                    </div>
+                  </section>
+                </div>
+              </div>
+            </div>
+          </div>
+          <p class="shot-caption"><span class="dot" aria-hidden="true"></span>Library Home preview — rebuilt with CSS, not a Steam screenshot</p>
+        </div>
+      </div>
+    </section>
+
+    <div class="wrap">
+      <div class="orn" aria-hidden="true"><span></span><i>◆</i><span></span></div>
+    </div>
+
+    <section class="section" id="overview" aria-labelledby="overview-title">
+      <div class="wrap">
+        <header class="sec-head">
+          <p class="eyebrow center"><span class="eyebrow-line" aria-hidden="true"></span>Overview<span class="eyebrow-line flip" aria-hidden="true"></span></p>
+          <h2 id="overview-title">One shelf less. Nothing else moved.</h2>
+          <p class="sec-lead">The What&rsquo;s New shelf leaves Library Home; your games, your other shelves and every other Steam window stay exactly where they were.</p>
+        </header>
+
+        <div class="features">
+          <article class="feature reveal">
+            <span class="feature-ico" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3l18 18"/><path d="M10.6 10.6a2 2 0 0 0 2.8 2.8"/><path d="M9.9 5.2A10.4 10.4 0 0 1 12 5c4.4 0 8.2 2.7 9.8 6.5a10.7 10.7 0 0 1-2.6 3.7"/><path d="M6.2 6.7A10.9 10.9 0 0 0 2.2 11.5 10.4 10.4 0 0 0 12 18c1 0 2-.1 2.9-.4"/></svg>
+            </span>
+            <h3>The whole shelf goes</h3>
+            <p>The heading, the settings gear, the news cards and the space they leave behind disappear together. No blank strip stays at the top of your library.</p>
+          </article>
+          <article class="feature reveal">
+            <span class="feature-ico" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 3 7.5 12 12l9-4.5L12 3Z"/><path d="m3 12 9 4.5 9-4.5"/><path d="m3 16.5 9 4.5 9-4.5"/></svg>
+            </span>
+            <h3>Found by structure</h3>
+            <p>The plugin looks for the news list and the settings gear beside it, not for Steam&rsquo;s changing class names. Small interface updates are less likely to break it.</p>
+          </article>
+          <article class="feature reveal">
+            <span class="feature-ico" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5.5-5 1.5 2-5.5 5-1.5Z"/></svg>
+            </span>
+            <h3>Two safety nets</h3>
+            <p>If the usual pattern is missing on Library Home, it tries a settings gear inside a panel, then a localized What&rsquo;s New heading in many languages.</p>
+          </article>
+          <article class="feature reveal">
+            <span class="feature-ico" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11a8 8 0 0 0-14.6-4.5L4 8"/><path d="M4 4v4h4"/><path d="M4 13a8 8 0 0 0 14.6 4.5L20 16"/><path d="M20 20v-4h-4"/></svg>
+            </span>
+            <h3>Keeps up with redraws</h3>
+            <p>Steam redraws Library Home often. An observer hides the shelf again on each redraw, with a small check every half second as a backup.</p>
+          </article>
+          <article class="feature reveal">
+            <span class="feature-ico" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 14 4 9l5-5"/><path d="M4 9h9.5a5.5 5.5 0 0 1 0 11H8"/></svg>
+            </span>
+            <h3>Reversible by design</h3>
+            <p>Two small changes: one attribute on the hidden nodes and one style rule. Disable or unload the plugin and both are removed.</p>
+          </article>
+          <article class="feature reveal">
+            <span class="feature-ico" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 5 6v5c0 4.2 2.8 8 7 10 4.2-2 7-5.8 7-10V6l-7-3Z"/><path d="m9.2 12 2 2 3.6-4"/></svg>
+            </span>
+            <h3>Zero footprint</h3>
+            <p>No theme, no network requests, no background service and no options to fill in. The plugin settings page only shows a short note.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="how" aria-labelledby="how-title">
+      <div class="wrap">
+        <header class="sec-head">
+          <p class="eyebrow center"><span class="eyebrow-line" aria-hidden="true"></span>How it works<span class="eyebrow-line flip" aria-hidden="true"></span></p>
+          <h2 id="how-title">Small on purpose</h2>
+          <p class="sec-lead">Four steps find the shelf, hide it, and keep it hidden while the plugin is on.</p>
+        </header>
+
+        <div class="how-grid">
+          <ol class="how-list">
+            <li class="how-step reveal">
+              <span class="how-num" aria-hidden="true">I</span>
+              <div>
+                <h3>Spot the shelf</h3>
+                <p>On Library Home, the plugin collects every list or grid and walks up to the container that holds only that list and a settings gear after it.</p>
+              </div>
+            </li>
+            <li class="how-step reveal">
+              <span class="how-num" aria-hidden="true">II</span>
+              <div>
+                <h3>Fall back when needed</h3>
+                <p>No match? It looks for a settings gear inside a panel, then for a localized What&rsquo;s New heading. The plugin recognizes 19 label variants across many languages.</p>
+              </div>
+            </li>
+            <li class="how-step reveal">
+              <span class="how-num" aria-hidden="true">III</span>
+              <div>
+                <h3>Hide the shelf and its gap</h3>
+                <p>The shelf root and up to two single-child wrappers get the hidden marker, so the padding and animation layers leave no empty space behind.</p>
+              </div>
+            </li>
+            <li class="how-step reveal">
+              <span class="how-num" aria-hidden="true">IV</span>
+              <div>
+                <h3>Watch, then clean up</h3>
+                <p>A DOM observer and a 500 ms check keep the shelf hidden as Steam redraws. Disable or unload the plugin and the markers and the style rule are removed.</p>
+              </div>
+            </li>
+          </ol>
+
+          <aside class="spec-card glass reveal" aria-label="Plugin facts">
+            <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span>Plugin card</p>
+            <h3>Hide What&rsquo;s New</h3>
+            <dl class="spec-rows">
+              <div><dt>Plugin ID</dt><dd><code>com.saruteki.hide-whats-new</code></dd></div>
+              <div><dt>Version</dt><dd>2.1.0</dd></div>
+              <div><dt>Requires</dt><dd>Steam desktop · Millennium 3.4+</dd></div>
+              <div><dt>Theme needed</dt><dd>None</dd></div>
+              <div><dt>Network access</dt><dd>None</dd></div>
+              <div><dt>Settings</dt><dd>One short note</dd></div>
+            </dl>
+            <button type="button" class="copy-line" data-copy="com.saruteki.hide-whats-new">
+              <code>com.saruteki.hide-whats-new</code>
+              <span>Copy</span>
+            </button>
+            <a class="spec-link" href="https://github.com/SaruTeki/hide-whats-new/blob/main/frontend/whats-new.ts" target="_blank" rel="noopener">Read whats-new.ts on GitHub →</a>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="installation" aria-labelledby="installation-title">
+      <div class="wrap">
+        <header class="sec-head">
+          <p class="eyebrow center"><span class="eyebrow-line" aria-hidden="true"></span>Setup<span class="eyebrow-line flip" aria-hidden="true"></span></p>
+          <h2 id="installation-title">Installed in a minute</h2>
+        </header>
+
+        <ol class="steps">
+          <li class="step glass reveal">
+            <span class="step-num" aria-hidden="true">I</span>
+            <h3>Download</h3>
+            <p>Get <code>hide-whats-new.zip</code> (version 2.1.0): the plugin, the Windows installer and a short install guide.</p>
+            <div class="step-links">
+              <a class="btn btn-ghost btn-sm" href="https://github.com/SaruTeki/hide-whats-new/raw/main/hide-whats-new.zip" download>Download the ZIP</a>
+              <a class="step-link" href="https://github.com/SaruTeki/hide-whats-new/raw/main/dist/com.saruteki.hide-whats-new.star" download>or just the <code>.star</code> file</a>
+            </div>
+          </li>
+          <li class="step glass reveal">
+            <span class="step-num" aria-hidden="true">II</span>
+            <h3>Install</h3>
+            <p>On Windows, close Steam, unzip the pack and run <code>INSTALL_HIDE_WHATS_NEW.bat</code>. Otherwise, copy the plugin into:</p>
+            <button type="button" class="copy-line" data-copy="Steam/millennium/plugins/">
+              <code>Steam/millennium/plugins/</code>
+              <span>Copy</span>
+            </button>
+          </li>
+          <li class="step glass reveal">
+            <span class="step-num" aria-hidden="true">III</span>
+            <h3>Enable</h3>
+            <p>Start Steam and open <strong>Steam › Millennium › Plugins</strong>. Turn on <strong>Hide What&rsquo;s New</strong>, restart Steam if Millennium asks, then open <strong>Library › Home</strong>.</p>
+          </li>
+        </ol>
+
+        <div class="after glass reveal">
+          <div>
+            <h3>Upgrading from an earlier build?</h3>
+            <p>Delete any older Hide What&rsquo;s New <code>.star</code> file from <code>millennium/plugins/</code> before installing this version, so only one copy is enabled.</p>
+            <p>If Steam still shows the shelf, check that <strong>Hide What&rsquo;s New</strong> is enabled in <strong>Millennium › Plugins</strong>, then restart Steam.</p>
+          </div>
+          <div class="after-side">
+            <p class="eyebrow">Disable or remove</p>
+            <p>Turn the plugin off in <strong>Millennium › Plugins</strong> and reload the interface: the shelf comes back. To remove it, run <code>UNINSTALL_HIDE_WHATS_NEW.bat</code> or delete its <code>.star</code> file.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tight" id="notes" aria-labelledby="notes-title">
+      <div class="wrap">
+        <header class="sec-head">
+          <p class="eyebrow center"><span class="eyebrow-line" aria-hidden="true"></span>In short<span class="eyebrow-line flip" aria-hidden="true"></span></p>
+          <h2 id="notes-title" class="h-sm">Good to know</h2>
+        </header>
+        <ul class="facts">
+          <li class="reveal">Requires the <strong>Steam desktop client</strong> and <strong>Millennium 3.4 or newer</strong>.</li>
+          <li class="reveal">No theme needed: it works with Steam&rsquo;s default look and alongside the <a href="https://saruteki.github.io/silksong/">Silksong theme</a>.</li>
+          <li class="reveal">The plugin is not signed. Millennium may show a warning; allow it.</li>
+          <li class="reveal">No network requests, no background service and no edits to Steam files; the settings page only shows a short note.</li>
+          <li class="reveal">If Steam changes its layout and the shelf cannot be found, the plugin hides nothing; other shelves and windows are untouched.</li>
+          <li class="reveal">The Windows installer checks Millennium 3.4+, waits for Steam to close and asks for administrator rights only if needed.</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-grid">
+      <div class="footer-brand">
+        <img src="assets/favicon.svg" alt="" width="40" height="40">
+        <div>
+          <strong>Hide What&rsquo;s New</strong>
+          <span>Millennium plugin for Steam · by SaruTeki</span>
+        </div>
+      </div>
+      <nav class="footer-nav" aria-label="Footer links">
+        <a href="#overview">Overview</a>
+        <a href="#how">How it works</a>
+        <a href="#installation">Installation</a>
+        <a href="#notes">Notes</a>
+        <a href="https://github.com/SaruTeki/hide-whats-new" target="_blank" rel="noopener">GitHub</a>
+      </nav>
+    </div>
+    <div class="wrap footer-fine">
+      <p>Not affiliated with Valve Corporation or the Millennium project. Steam is a trademark of Valve Corporation.</p>
+      <p>Page fonts <strong>Cinzel</strong> (Natanael Gama) and <strong>Alegreya Sans</strong> (Huerta Tipográfica), under SIL Open Font License 1.1.</p>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js" defer></script>
+</body>
+</html>
