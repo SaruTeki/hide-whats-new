@@ -4,7 +4,7 @@
 
 A small [Millennium](https://steambrew.app/) plugin for the Steam desktop client.
 
-[Showcase page](https://saruteki.github.io/hide-whats-new/) · [Download hide-whats-new.zip](https://github.com/SaruTeki/hide-whats-new/raw/main/hide-whats-new.zip) · [Installation](#installation) · [How it works](#how-it-works)
+[Showcase page](https://saruteki.github.io/hide-whats-new/) · [Download hide-whats-new.zip](https://github.com/SaruTeki/hide-whats-new/releases/download/v2.1.0/hide-whats-new.zip) · [Installation](#installation) · [How it works](#how-it-works)
 
 `Steam` `Millennium` `Plugin 2.1.0` `No settings` `Reversible`
 
@@ -33,7 +33,7 @@ If the plugin cannot find the shelf, it does nothing. It never touches other she
 
 ### Windows pack (recommended)
 
-Download [`hide-whats-new.zip`](https://github.com/SaruTeki/hide-whats-new/raw/main/hide-whats-new.zip) (version 2.1.0). It contains the plugin, `INSTALL_HIDE_WHATS_NEW.bat`, `UNINSTALL_HIDE_WHATS_NEW.bat` and `INSTALLATION.txt`.
+Download [`hide-whats-new.zip`](https://github.com/SaruTeki/hide-whats-new/releases/download/v2.1.0/hide-whats-new.zip) (version 2.1.0). It contains the plugin, `INSTALL_HIDE_WHATS_NEW.bat`, `UNINSTALL_HIDE_WHATS_NEW.bat` and `INSTALLATION.txt`.
 
 1. Close Steam completely.
 2. Unzip the pack into one folder and run `INSTALL_HIDE_WHATS_NEW.bat`.
@@ -44,7 +44,7 @@ Download [`hide-whats-new.zip`](https://github.com/SaruTeki/hide-whats-new/raw/m
 
 ### Manual install
 
-1. Download [`dist/com.saruteki.hide-whats-new.star`](https://github.com/SaruTeki/hide-whats-new/raw/main/dist/com.saruteki.hide-whats-new.star).
+1. Download [`dist/com.saruteki.hide-whats-new.star`](https://github.com/SaruTeki/hide-whats-new/releases/download/v2.1.0/com.saruteki.hide-whats-new.star).
 2. Copy it to `Steam/millennium/plugins/`. On Windows this is usually `C:\Program Files (x86)\Steam\millennium\plugins\`.
 3. Start Steam, open **Steam -> Millennium -> Plugins** and enable **Hide What's New**.
 4. Open **Library -> Home**.
